@@ -1,0 +1,10 @@
+{
+  "ClassName": "Folder",
+  "Children": [
+    { "Name": "StateUpdate", "ClassName": "RemoteEvent" },
+    { "Name": "ActionRequest", "ClassName": "RemoteEvent" },
+    { "Name": "OpenUI", "ClassName": "RemoteEvent" },
+    { "Name": "Notify", "ClassName": "RemoteEvent" },
+    { "Name": "VFXEvent", "ClassName": "RemoteEvent" }
+  ]
+}

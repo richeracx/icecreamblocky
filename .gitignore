@@ -1,0 +1,11 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+
+# Roblox Studio lock / backup files
+*.rbxl.lock
+*.rbxlx.lock
+*.bak
